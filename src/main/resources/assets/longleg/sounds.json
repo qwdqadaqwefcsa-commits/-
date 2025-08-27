@@ -1,0 +1,14 @@
+{
+  "longleg_summon": {
+    "subtitle": "sounds.longleg.longleg_summon",
+    "sounds": [
+      "longleg:longleg_summon"
+    ]
+  },
+  "longleg_ambient": {
+    "subtitle": "sounds.longleg.longleg_ambient",
+    "sounds": [
+      "longleg:longleg_ambient"
+    ]
+  }
+}
